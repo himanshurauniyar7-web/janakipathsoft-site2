@@ -3247,4 +3247,16 @@ header{background:#f6efe1!important;backdrop-filter:none!important;-webkit-backd
 .promo-frame video{position:relative;z-index:1}
 .promo-play{z-index:2}
 .demo-panel label{color:#f3e5c3}
-</style></body></html>
+</style><script>
+/* Janaki PathSoft visitor counter: free, no signup, no personal data.
+   Counts one visit per browser session. Fails silently. Invisible.
+   Read total: https://countapi.mileshilliard.com/api/v1/get/janakipathsoft-in-visits */
+(function(){try{
+  if(sessionStorage.getItem("jp_visit_counted"))return;
+  sessionStorage.setItem("jp_visit_counted","1");
+  fetch("https://countapi.mileshilliard.com/api/v1/hit/janakipathsoft-in-visits",{mode:"cors",keepalive:true})
+    .then(function(r){return r.json()})
+    .then(function(d){window.__janakiVisits=d&&d.value})
+    .catch(function(){});
+}catch(e){}})();
+</script></body></html>
